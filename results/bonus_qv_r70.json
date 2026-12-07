@@ -1,0 +1,24 @@
+{
+ "adapter": "adapters/bonus-qv-r70",
+ "target_modules": [
+  "q_proj",
+  "v_proj"
+ ],
+ "r": 70,
+ "alpha": 140,
+ "trainable_params": 10035200,
+ "tool_zero": {
+  "pass_k": 0.9667,
+  "pass1": 0.9889,
+  "format": 1.0,
+  "tokens_per_solved": 3020,
+  "n_tasks": 30
+ },
+ "sql_few": {
+  "pass_k": 0.3,
+  "pass1": 0.3667,
+  "format": 0.9889,
+  "tokens_per_solved": 1402,
+  "n_tasks": 30
+ }
+}
